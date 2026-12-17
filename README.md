@@ -350,9 +350,3 @@ Recall@5 по сравнению с обычным Vector RAG
 - [NetworkX](https://networkx.org/)
 - [spaCy](https://spacy.io/)
 - [Streamlit](https://streamlit.io/)
-
-## Автор
-
-Мария Голубева
-
-Практическая работа по дисциплине MLOps, 2026.
