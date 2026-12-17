@@ -42,6 +42,8 @@ class LLMClient:
         context = "\n\n".join(
             f"[{r['doc_id']}]\n"
             f"Title: {r['title']}\n"
+            f"Source: {r.get('source', 'Unknown')}\n"
+            f"Published: {r.get('published_at', 'Unknown')}\n"
             f"{r['text']}"
             for r in results
         )

@@ -1,0 +1,757 @@
+[
+  {
+    "question_type": "inference_query",
+    "expected_answer": "Google",
+    "gold_doc_ids": [
+      "doc_0033",
+      "doc_0042",
+      "doc_0115",
+      "doc_0237"
+    ],
+    "metrics": {
+      "recall": 0.5,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "all_evidence": 0.0
+    },
+    "query": "Which company, known for its efforts to make the internet easier to navigate and recently involved in a legal battle covered by TechCrunch, has been claimed to both secure its default search engine status with a multibillion-dollar expenditure and to impact news publishers' revenue through anticompetitive practices, as reported by TechCrunch and The Verge?",
+    "method": "vector",
+    "results": [
+      {
+        "chunk_id": "doc_0033_c0005",
+        "doc_id": "doc_0033",
+        "title": "News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line",
+        "text": "“The anticompetitive effects of Google’s scheme cause profound harm to competition, to consumers, to labor, and to a democratic free press,” reads an announcement posted to the website of the law firm handling the case, Hausfeld.\n\n“Plaintiff Helena World Chronicle, LLC invokes the Sherman Act and Clayton Act to seek class-wide monetary and injunctive relief to restore and ensure competition for digital news and reference publishing and set up guardrails to preserve a free marketplace of ideas in the new era of artificial intelligence,” it states.\n\nA Google spokesperson offered a statement on the lawsuit, saying “This lawsuit is meritless. People have many ways to access information and news content today – through publishers’ websites, dedicated apps, social media platforms, print papers and more. Google links people to publishers’ websites more than 24 billion times each month – at no cost to them.”\n\nThe complaint is available below.\n\nHelena World Chronicle, LLC v. Google LLC and Alphabet Inc by TechCrunch on Scribd\n\nEditor’s note: This post was updated after publication with a statement provided by Google on Friday evening.",
+        "token_count": 223,
+        "score": 0.6656218767166138,
+        "source": "TechCrunch",
+        "published_at": "2023-12-15 17:56:02",
+        "url": "https://techcrunch.com/2023/12/15/news-publisher-files-class-action-antitrust-suit-against-google-citing-ais-harms-to-their-bottom-line/"
+      },
+      {
+        "chunk_id": "doc_0237_c0000",
+        "doc_id": "doc_0237",
+        "title": "5 things we learned so far about the Google antitrust case",
+        "text": "Google CEO Sundar Pichai testified Monday in the U.S. government’s antitrust trial against the company. The executive defended Google’s business tactics, including its deal with Apple and other partners to make Google the default search engine.\n\nThe lawsuit stems from a 2020 antitrust claim over Google’s dominance in the online search market. The claim is separate from one filed in January by the Department of Justice, along with eight states including New York, California and Colorado, that aims to “halt Google’s anticompetitive scheme, unwind Google’s monopolistic grip on the market and restore competition to digital advertising.”\n\nThe government has argued that Google uses its platforms and deals with partners to block out any competition in search or advertising, thus hindering competitors from accessing the data they’d need to improve their products.\n\nGoogle argues that it’s just doing business. Everybody wants Google as the default engine because it’s the best. That doesn’t make its actions illegal, the company says.\n\nMonday’s trial hearing revealed plenty of juicy tidbits, including the $26.3 billion Google spent making itself the default search engine across platforms in 2021, how Google tried to take it further and have Chrome preinstalled on iPhones and more.\n\nGoogle paid $26 billion in 2021",
+        "token_count": 256,
+        "score": 0.6616381406784058,
+        "source": "TechCrunch",
+        "published_at": "2023-10-31 02:30:32",
+        "url": "https://techcrunch.com/2023/10/30/5-things-we-learned-so-far-about-the-google-antitrust-case/"
+      },
+      {
+        "chunk_id": "doc_0015_c0000",
+        "doc_id": "doc_0015",
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "text": "More from the US v Google trial: Vertical search, pre-installs and the case of Firefox/Yahoo\n\nWe’re nearly two months into the Justice Department’s landmark antitrust case against Google — one of the biggest fights in tech antitrust since the U.S. took Microsoft to trial in the 1990s — and the revelations just keep getting juicier.\n\nIn our last roundup, we learned how Google spent $26.3 billion in 2021 making itself the default search engine across platforms and how Google tried to have Chrome preinstalled on iPhones. Over the past couple of weeks, more of the inner workings of Google has come to light, including some of the search engine’s most lucrative search queries, what the revenue-share agreements between Google and Android OEMs look like and why Expedia has a bone to pick with Google.\n\nBefore we go into some of these tidbits…\n\nWhy the Google vs. U.S. antitrust case matters\n\nThe government has argued that Google uses its platforms and deals with partners to block out any competition in search or advertising, thus hindering competitors from accessing the data they’d need to improve their products. If Judge Amit Mehta rules against Google, the search giant may have to change its behavior and share its APIs with third-party",
+        "token_count": 256,
+        "score": 0.6346726417541504,
+        "source": "TechCrunch",
+        "published_at": "2023-11-13 14:37:44",
+        "url": "https://techcrunch.com/2023/11/13/more-from-the-us-v-google-trial-vertical-search-pre-installs-and-the-case-of-firefox-yahoo/"
+      },
+      {
+        "chunk_id": "doc_0075_c0011",
+        "doc_id": "doc_0075",
+        "title": "Here’s how Rainforest, a budding Stripe rival, aims to win over software companies",
+        "text": "itch raises $25M Series A extension led by Ribbit Capital, increasing the round’s total to $46M\n\nResy and Eater co-founder raises $24M for Blackbird, a restaurant loyalty platform\n\nSparx wants to do for enterprise what Truebill did for consumer recurring bills\n\nTen Key Labs wants to simplify managing equity for startups\n\nSeen elsewhere\n\nLogistics company Loop raises $35M to modernize the supply chain (Also, check out TechCrunch’s previous story on Loop.)\n\nShift4 acquires SpotOn unit for $100M (TechCrunch previously covered SpotOn here.)\n\nReserv raises $20M for AI-driven insurtech software\n\nVyzer raises $6.3M seed round for AI-powered wealth management platform\n\nKafene adds another $12.6M to its Series B round (TechCrunch previously covered Kafene here.)\n\nFintech firm Revio boosts community bank growth with $2.5M funding\n\nSkyWatch acquires Droneinsurance.com\n\nAP Automation Fintech Stampli announces $61M round led by Blackstone",
+        "token_count": 224,
+        "score": 0.627044677734375,
+        "source": "TechCrunch",
+        "published_at": "2023-10-08 14:16:01",
+        "url": "https://techcrunch.com/2023/10/08/heres-how-rainforest-an-atlanta-fintech-startup-and-stripe-rival-aims-to-win-over-software-companies/"
+      },
+      {
+        "chunk_id": "doc_0301_c0005",
+        "doc_id": "doc_0301",
+        "title": "Deft is building e-commerce search to help you find the right product quickly",
+        "text": " continue to be impressed with each product enhancement,” Casson told TechCrunch over email.\n\nAdii Pienaar, another investor, and co-founder of WooCommerce, which was acquired by Automattic, told TechCrunch over a call that he sees Deft as solving user experience problems.\n\n“Over the last couple of years, consumers have been trying out new ways to interact with and purchase products. I see Deft as creating a new kind of UX for purchasing,” he said.\n\nStartups like Neeva — which was founded by former Google execs — tried to convince people to switch to paid and private search with additional features. However, earlier this year, the startup shut down its consumer efforts and eventually got acquired by Snowflake.\n\nPienaar said that Deft has to give compelling reasons to users to switch to its service.\n\n“Users’ natural behavior for search is to follow the path of least resistance, i.e. most people just pick up their phone and just use the default search engine. For Deft to change that behavior, they will need to create a high-value proposition,” he said.\n\nAmir Konigsberg, an investor and founder of e-commerce search startup Twiggle (which shut down), said his startup wanted to solve ChatGPT",
+        "token_count": 256,
+        "score": 0.6195240020751953,
+        "source": "TechCrunch",
+        "published_at": "2023-11-03 13:00:14",
+        "url": "https://techcrunch.com/2023/11/03/deft-is-building-e-commerce-search-to-help-you-find-the-right-product-quickly/"
+      }
+    ],
+    "rejected": false,
+    "confidence": 0.6656218767166138,
+    "context_tokens": 1307,
+    "retrieval_ms": 746.1779169971123,
+    "answer": "Based on the provided evidence, the company is **Google**.\n\nThe documents indicate that Google is involved in a legal battle covered by TechCrunch [doc_0033, doc_0237, doc_0015]. Specifically:\n*   It spent **$26.3 billion** in 2021 to secure its status as the default search engine across platforms [doc_0237, doc_0015].\n*   A news publisher filed a class action antitrust suit against Google, claiming its practices harm competition and impact publishers' revenue [doc_0033].",
+    "prompt_tokens": 1704,
+    "completion_tokens": 133,
+    "total_tokens": 1837,
+    "total_ms": 28331.687708036043
+  },
+  {
+    "question_type": "inference_query",
+    "expected_answer": "Google",
+    "gold_doc_ids": [
+      "doc_0033",
+      "doc_0042",
+      "doc_0115",
+      "doc_0237"
+    ],
+    "metrics": {
+      "recall": 0.5,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "all_evidence": 0.0
+    },
+    "query": "Which company, known for its efforts to make the internet easier to navigate and recently involved in a legal battle covered by TechCrunch, has been claimed to both secure its default search engine status with a multibillion-dollar expenditure and to impact news publishers' revenue through anticompetitive practices, as reported by TechCrunch and The Verge?",
+    "method": "optimized_graphrag",
+    "results": [
+      {
+        "chunk_id": "doc_0033_c0005",
+        "doc_id": "doc_0033",
+        "title": "News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line",
+        "text": "“The anticompetitive effects of Google’s scheme cause profound harm to competition, to consumers, to labor, and to a democratic free press,” reads an announcement posted to the website of the law firm handling the case, Hausfeld. A Google spokesperson offered a statement on the lawsuit, saying “This lawsuit is meritless. People have many ways to access information and news content today – through publishers’ websites, dedicated apps, social media platforms, print papers and more. Google links people to publishers’ websites more than 24 billion times each month – at no cost to them.” Google LLC and Alphabet Inc by TechCrunch on Scribd",
+        "token_count": 223,
+        "score": 0.1015139751552795,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 1,
+          "bm25": 3,
+          "graph": 4
+        },
+        "original_text": "“The anticompetitive effects of Google’s scheme cause profound harm to competition, to consumers, to labor, and to a democratic free press,” reads an announcement posted to the website of the law firm handling the case, Hausfeld.\n\n“Plaintiff Helena World Chronicle, LLC invokes the Sherman Act and Clayton Act to seek class-wide monetary and injunctive relief to restore and ensure competition for digital news and reference publishing and set up guardrails to preserve a free marketplace of ideas in the new era of artificial intelligence,” it states.\n\nA Google spokesperson offered a statement on the lawsuit, saying “This lawsuit is meritless. People have many ways to access information and news content today – through publishers’ websites, dedicated apps, social media platforms, print papers and more. Google links people to publishers’ websites more than 24 billion times each month – at no cost to them.”\n\nThe complaint is available below.\n\nHelena World Chronicle, LLC v. Google LLC and Alphabet Inc by TechCrunch on Scribd\n\nEditor’s note: This post was updated after publication with a statement provided by Google on Friday evening.",
+        "source": "TechCrunch",
+        "published_at": "2023-12-15 17:56:02",
+        "url": "https://techcrunch.com/2023/12/15/news-publisher-files-class-action-antitrust-suit-against-google-citing-ais-harms-to-their-bottom-line/"
+      },
+      {
+        "chunk_id": "doc_0237_c0005",
+        "doc_id": "doc_0237",
+        "title": "5 things we learned so far about the Google antitrust case",
+        "text": "to 2005, when Microsoft’s Internet Explorer became the default search engine. Back then, Google’s legal chief David Drummond sent Microsoft an angry letter, saying that making Internet Explorer the search default was anticompetitive. Oh, how the tables have turned. The letter declared that problems with a default setting are made worse by how changes to defaults are handled, and that most end users “do not change defaults.” These are exactly the arguments that other search engine companies, like DuckDuckGo, Brave or Microsoft’s Bing, make when they accuse Google of being anticompetitive by making deals with Apple and others. Microsoft",
+        "token_count": 256,
+        "score": 0.09983034983034983,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 2,
+          "bm25": 1,
+          "graph": 17
+        },
+        "original_text": " to 2005, when Microsoft’s Internet Explorer became the default search engine. Back then, Google’s legal chief David Drummond sent Microsoft an angry letter, saying that making Internet Explorer the search default was anticompetitive. Oh, how the tables have turned.\n\nAfter establishing that Google understands the inherent value of defaults, Bellshaw brought up Drummond’s letter to establish the hypocrisy of Google today. The letter declared that problems with a default setting are made worse by how changes to defaults are handled, and that most end users “do not change defaults.”\n\nThese are exactly the arguments that other search engine companies, like DuckDuckGo, Brave or Microsoft’s Bing, make when they accuse Google of being anticompetitive by making deals with Apple and others. The DOJ doubled down on this, saying Google has become the monopoly it denounced years ago.\n\nWhat does it all mean?\n\nThe case is expected to continue for several weeks, bringing to a head one of the biggest fights in tech antitrust since the U.S. took Microsoft to trial in the 1990s.\n\nIf the judge rules against Google, the outcome could look a lot like the Microsoft deal, in which the computer company was required to change its behavior and share its APIs with third-party developers. Microsoft",
+        "source": "TechCrunch",
+        "published_at": "2023-10-31 02:30:32",
+        "url": "https://techcrunch.com/2023/10/30/5-things-we-learned-so-far-about-the-google-antitrust-case/"
+      },
+      {
+        "chunk_id": "doc_0015_c0000",
+        "doc_id": "doc_0015",
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "text": "More from the US v Google trial: Vertical search, pre-installs and the case of Firefox/Yahoo In our last roundup, we learned how Google spent $26.3 billion in 2021 making itself the default search engine across platforms and how Google tried to have Chrome preinstalled on iPhones. Over the past couple of weeks, more of the inner workings of Google has come to light, including some of the search engine’s most lucrative search queries, what the revenue-share agreements between Google and Android OEMs look like and why Expedia has a bone to pick with Google. Before we go into some of these tidbits…",
+        "token_count": 256,
+        "score": 0.09193979933110367,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 3,
+          "bm25": 6,
+          "graph": 5
+        },
+        "original_text": "More from the US v Google trial: Vertical search, pre-installs and the case of Firefox/Yahoo\n\nWe’re nearly two months into the Justice Department’s landmark antitrust case against Google — one of the biggest fights in tech antitrust since the U.S. took Microsoft to trial in the 1990s — and the revelations just keep getting juicier.\n\nIn our last roundup, we learned how Google spent $26.3 billion in 2021 making itself the default search engine across platforms and how Google tried to have Chrome preinstalled on iPhones. Over the past couple of weeks, more of the inner workings of Google has come to light, including some of the search engine’s most lucrative search queries, what the revenue-share agreements between Google and Android OEMs look like and why Expedia has a bone to pick with Google.\n\nBefore we go into some of these tidbits…\n\nWhy the Google vs. U.S. antitrust case matters\n\nThe government has argued that Google uses its platforms and deals with partners to block out any competition in search or advertising, thus hindering competitors from accessing the data they’d need to improve their products. If Judge Amit Mehta rules against Google, the search giant may have to change its behavior and share its APIs with third-party",
+        "source": "TechCrunch",
+        "published_at": "2023-11-13 14:37:44",
+        "url": "https://techcrunch.com/2023/11/13/more-from-the-us-v-google-trial-vertical-search-pre-installs-and-the-case-of-firefox-yahoo/"
+      },
+      {
+        "chunk_id": "doc_0301_c0005",
+        "doc_id": "doc_0301",
+        "title": "Deft is building e-commerce search to help you find the right product quickly",
+        "text": "continue to be impressed with each product enhancement,” Casson told TechCrunch over email. “Over the last couple of years, consumers have been trying out new ways to interact with and purchase products. Startups like Neeva — which was founded by former Google execs — tried to convince people to switch to paid and private search with additional features. However, earlier this year, the startup shut down its consumer efforts and eventually got acquired by Snowflake. “Users’ natural behavior for search is to follow the path of least resistance, i.e. most people just pick up their phone and just use the default search engine.",
+        "token_count": 256,
+        "score": 0.09140692640692641,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 5,
+          "bm25": 2,
+          "graph": 22
+        },
+        "original_text": " continue to be impressed with each product enhancement,” Casson told TechCrunch over email.\n\nAdii Pienaar, another investor, and co-founder of WooCommerce, which was acquired by Automattic, told TechCrunch over a call that he sees Deft as solving user experience problems.\n\n“Over the last couple of years, consumers have been trying out new ways to interact with and purchase products. I see Deft as creating a new kind of UX for purchasing,” he said.\n\nStartups like Neeva — which was founded by former Google execs — tried to convince people to switch to paid and private search with additional features. However, earlier this year, the startup shut down its consumer efforts and eventually got acquired by Snowflake.\n\nPienaar said that Deft has to give compelling reasons to users to switch to its service.\n\n“Users’ natural behavior for search is to follow the path of least resistance, i.e. most people just pick up their phone and just use the default search engine. For Deft to change that behavior, they will need to create a high-value proposition,” he said.\n\nAmir Konigsberg, an investor and founder of e-commerce search startup Twiggle (which shut down), said his startup wanted to solve ChatGPT",
+        "source": "TechCrunch",
+        "published_at": "2023-11-03 13:00:14",
+        "url": "https://techcrunch.com/2023/11/03/deft-is-building-e-commerce-search-to-help-you-find-the-right-product-quickly/"
+      },
+      {
+        "chunk_id": "doc_0075_c0011",
+        "doc_id": "doc_0075",
+        "title": "Here’s how Rainforest, a budding Stripe rival, aims to win over software companies",
+        "text": "itch raises $25M Series A extension led by Ribbit Capital, increasing the round’s total to $46M Resy and Eater co-founder raises $24M for Blackbird, a restaurant loyalty platform Ten Key Labs wants to simplify managing equity for startups Seen elsewhere Logistics company Loop raises $35M to modernize the supply chain (Also, check out TechCrunch’s previous story on Loop.) Shift4 acquires SpotOn unit for $100M (TechCrunch previously covered SpotOn here.) Kafene adds another $12.6M to its Series B round (TechCrunch previously covered Kafene here.)",
+        "token_count": 224,
+        "score": 0.08273596176821982,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 4,
+          "bm25": 7,
+          "graph": 42
+        },
+        "original_text": "itch raises $25M Series A extension led by Ribbit Capital, increasing the round’s total to $46M\n\nResy and Eater co-founder raises $24M for Blackbird, a restaurant loyalty platform\n\nSparx wants to do for enterprise what Truebill did for consumer recurring bills\n\nTen Key Labs wants to simplify managing equity for startups\n\nSeen elsewhere\n\nLogistics company Loop raises $35M to modernize the supply chain (Also, check out TechCrunch’s previous story on Loop.)\n\nShift4 acquires SpotOn unit for $100M (TechCrunch previously covered SpotOn here.)\n\nReserv raises $20M for AI-driven insurtech software\n\nVyzer raises $6.3M seed round for AI-powered wealth management platform\n\nKafene adds another $12.6M to its Series B round (TechCrunch previously covered Kafene here.)\n\nFintech firm Revio boosts community bank growth with $2.5M funding\n\nSkyWatch acquires Droneinsurance.com\n\nAP Automation Fintech Stampli announces $61M round led by Blackstone",
+        "source": "TechCrunch",
+        "published_at": "2023-10-08 14:16:01",
+        "url": "https://techcrunch.com/2023/10/08/heres-how-rainforest-an-atlanta-fintech-startup-and-stripe-rival-aims-to-win-over-software-companies/"
+      }
+    ],
+    "rejected": false,
+    "confidence": 0.6656218767166138,
+    "context_tokens": 727,
+    "retrieval_ms": 458.9618749450892,
+    "answer": "Based on the provided evidence, the company is **Google** (or Google LLC/Alphabet Inc.).\n\n*   **Legal Battle:** TechCrunch reported on a class action antitrust suit filed by news publishers against Google [doc_0033] and covered details of the US v. Google trial [doc_0237, doc_0015].\n*   **Default Search Engine Expenditure:** TechCrunch reported that Google spent $26.3 billion in 2021 making itself the default search engine across platforms [doc_0015].\n*   **Impact on News Publishers:** The lawsuit cited anticompetitive effects of Google's scheme causing harm to news publishers' bottom lines [doc_0033].",
+    "prompt_tokens": 1095,
+    "completion_tokens": 162,
+    "total_tokens": 1257,
+    "total_ms": 3394.9550830293447
+  },
+  {
+    "question_type": "comparison_query",
+    "expected_answer": "no",
+    "gold_doc_ids": [
+      "doc_0031",
+      "doc_0305"
+    ],
+    "metrics": {
+      "recall": 0.5,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "all_evidence": 0.0
+    },
+    "query": "Does the article from Fortune claim that Alameda Research's business practices with FTX were illegal, while the article from The Verge suggests that Alameda Research had a negative balance that exceeded FTX's revenue, indicating potential financial issues?",
+    "method": "vector",
+    "results": [
+      {
+        "chunk_id": "doc_0305_c0005",
+        "doc_id": "doc_0305",
+        "title": "Today the FTX jury suffered through a code review",
+        "text": " the open market, but if it couldn’t finish, then backstop liquidity providers would step in. These were market makers, including Alameda, which could be compensated for the losses they take from a “backstop fund,” Wang said.\n\nBut FTX lied about how much money was in the backstop fund, Wang said. In court we saw the code that generated the fake number published on the website: it took the daily trading volume on FTX, multiplied it by a random number, divided it by a billion, and added it to the existing number displayed on the site. It had nothing to do with the actual amount of money in the insurance fund.\n\nAnd when there wasn’t enough money in the fund, money was moved there from Alameda’s accounts in order to pay the insurance out, Wang said.\n\nIn late 2019, Alameda had a negative balance on FTX. Because they sat in an open-plan office, Wang heard a trader ask Bankman-Fried if it was okay to keep withdrawing money from that account. Bankman-Fried said it was okay as long as it was lower than FTX’s total trading revenue. He was the CEO of both companies at the time.\n\nAlameda also allegedly kept FTX from looking bad by assuming some",
+        "token_count": 256,
+        "score": 0.7820206880569458,
+        "source": "The Verge",
+        "published_at": "2023-10-06 22:21:46",
+        "url": "https://www.theverge.com/2023/10/6/23906899/ftx-alameda-sam-bankman-fried-trial-gary-wang-testimony"
+      },
+      {
+        "chunk_id": "doc_0121_c0007",
+        "doc_id": "doc_0121",
+        "title": "In the end, the FTX trial was about the friends screwed along the way",
+        "text": " okay to dip into FTX’s profits. Then, it was okay to take more. Then, it was okay to take even more. First, it was a little line of credit just to provide liquidity. Then a bigger one. Then an effectively limitless one.\n\nEllison testified to something similar, choking back tears: “When I started working at Alameda, I don’t think I would have believed you if you told me I would be sending false balance sheets to our lenders or taking customer money, but over time, it was something I became more comfortable with.”\n\nEllison’s tenure as CEO of Alameda Research was an exercise in optics, she testified. Alameda Research was, by then, FTX’s sin-eater. When FTX took a loss in the hundreds of million dollars because a trader had exploited its system, Wang moved that loss onto Alameda’s balance sheet. FTX’s “insurance fund,” meant to keep traders from getting stuck with other traders’ losses, was totally made up — Alameda simply picked up the tab.\n\nEven that wasn’t good enough. Singh testified to sprucing up FTX’s balance sheet with backdated transactions in December 2021 to push FTX’s revenue “over the line” to $1 billion. By",
+        "token_count": 256,
+        "score": 0.7692916393280029,
+        "source": "The Verge",
+        "published_at": "2023-10-26 12:00:00",
+        "url": "https://www.theverge.com/2023/10/26/23931777/ftx-sam-bankman-fried-prosecution-case-friends-family"
+      },
+      {
+        "chunk_id": "doc_0053_c0010",
+        "doc_id": "doc_0053",
+        "title": "The jury finally hears from Sam Bankman-Fried",
+        "text": " to be better at marketing, he could take it over. It didn’t have anything to do with the money Alameda owed FTX at all.\n\nOf course not! Bankman-Fried didn’t learn about the $8 billion liability associated with Alameda until October 2022, he said. And he learned it all by himself, by looking at a computer database. When he found it, he was “very surprised!”\n\nBesides the two obvious lies Bankman-Fried told on the stand — about Alameda Research’s name and about “allow_negative” — I have been struck by how little he seems to know about his own companies. Apparently, Singh, Wang, and Ellison were out there just doing whatever their little hearts desired. Because Bankman-Fried was a CEO, but definitely not the kind that pays any attention to money at his crypto trading firm and futures exchange.",
+        "token_count": 177,
+        "score": 0.7619794607162476,
+        "source": "The Verge",
+        "published_at": "2023-10-28 00:12:41",
+        "url": "https://www.theverge.com/2023/10/27/23935683/sam-bankman-fried-ftx-fraud-direct-testimony-jury"
+      },
+      {
+        "chunk_id": "doc_0226_c0012",
+        "doc_id": "doc_0226",
+        "title": "Sex, Signal messages, and sabotaging FTX's code: SBF execs and Bahamas roommates tell all in court",
+        "text": " Iwamura | Bloomberg | Getty Images\n\nInvestment to zero\n\nThe third witness to take the stand was Matt Huang, co-founder and managing partner of Paradigm, a crypto venture capital firm that invested over $275 million in FTX. That stake was wiped out. Huang testified about his firm's due diligence on FTX, and he told the court that Bankman-Fried assured him that funds would be used for FTX and not Alameda. Additionally, he was promised that Alameda had no preferential treatment on the FTX platform, even though the hedge fund was one of its top traders. Huang said he was concerned about FTX's lack of a board of directors, but he eventually invested anyway. During cross-examination, Huang said Paradigm pressed Bankman-Fried on the board issue and was told he didn't want investors as directors but he did plan on having a board with experts. — CNBC's Dawn Giel contributed to this report.",
+        "token_count": 195,
+        "score": 0.7610747814178467,
+        "source": "Cnbc | World Business News Leader",
+        "published_at": "2023-10-06 20:17:00",
+        "url": "https://www.cnbc.com/2023/10/06/sex-signal-messages-and-sabotaging-ftxs-code-sbf-criminal-trial.html"
+      },
+      {
+        "chunk_id": "doc_0086_c0007",
+        "doc_id": "doc_0086",
+        "title": "Sam Bankman-Fried was a terrible boyfriend",
+        "text": " office. And when Alameda was scrounging for funds, Bankman-Fried told Ellison that FTX would be a good source of capital. The $65 billion line of credit Alameda Research had meant that it did not have to post collateral. There was no contract and no written terms, she testified. It also wasn’t visible to FTX’s auditors — she’d raised the question with Bankman-Fried, and he told her not to worry about it.\n\nAlameda’s credit line — which was taken in increments of $100,000 to $10 million at a time — was used for trading. Using the effectively unlimited funds “allowed us to make profitable trades we couldn’t have made otherwise,” Ellison testified.\n\nCustomer funds were also used when Bankman-Fried bought back FTX shares from Binance, an early investor, in the summer of 2021. Bankman-Fried told Ellison it was “really important,” otherwise “Binance would do things to mess with FTX.” Ellison says she told him Alameda didn’t have the money. So Bankman-Fried took $1 billion of FTX customer funds to buy out Binance, the first time Ellison recalled an amount that large. It was Bankman-Fried’s decision,",
+        "token_count": 256,
+        "score": 0.7583732008934021,
+        "source": "The Verge",
+        "published_at": "2023-10-10 23:50:21",
+        "url": "https://www.theverge.com/2023/10/10/23912036/sam-bankman-fried-ftx-caroline-ellison-alameda-research"
+      }
+    ],
+    "rejected": false,
+    "confidence": 0.7820206880569458,
+    "context_tokens": 1217,
+    "retrieval_ms": 80.5123329628259,
+    "answer": "Insufficient evidence. The provided documents are all from *The Verge* and do not contain any article from *Fortune*. Therefore, it is impossible to verify the claim regarding what a *Fortune* article states about Alameda Research's business practices being illegal.",
+    "prompt_tokens": 1581,
+    "completion_tokens": 55,
+    "total_tokens": 1636,
+    "total_ms": 2122.708083014004
+  },
+  {
+    "question_type": "comparison_query",
+    "expected_answer": "no",
+    "gold_doc_ids": [
+      "doc_0031",
+      "doc_0305"
+    ],
+    "metrics": {
+      "recall": 0.5,
+      "hit": 1.0,
+      "mrr": 0.5,
+      "all_evidence": 0.0
+    },
+    "query": "Does the article from Fortune claim that Alameda Research's business practices with FTX were illegal, while the article from The Verge suggests that Alameda Research had a negative balance that exceeded FTX's revenue, indicating potential financial issues?",
+    "method": "optimized_graphrag",
+    "results": [
+      {
+        "chunk_id": "doc_0121_c0005",
+        "doc_id": "doc_0121",
+        "title": "In the end, the FTX trial was about the friends screwed along the way",
+        "text": "In 2019, just months after FTX was founded, Wang oversaw code called “allow_negative” that let Alameda Research avoid being liquidated by FTX’s risk management. It was turned on in July. Wang’s testimony suggests that the fraud at FTX started very early since the same day that allow_negative was switched on, Bankman-Fried tweeted that Alameda’s account “was like everyone else’s.” For instance, Alameda Research first had a negative balance in late 2019, Wang testified. A little later, Wang discovered that Alameda was negative by $50 million more than",
+        "token_count": 256,
+        "score": 0.10443722943722944,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 2,
+          "bm25": 1,
+          "graph": 2
+        },
+        "original_text": "’s humility, but the photograph seemed to signify just the opposite: that the man in cargo shorts is so important, he doesn’t need to dress up, even to meet former world leaders.\n\nNow, in court, Bankman-Fried is wearing a suit.\n\nIn 2019, just months after FTX was founded, Wang oversaw code called “allow_negative” that let Alameda Research avoid being liquidated by FTX’s risk management. It was turned on in July. No other customer trading on FTX had “allow_negative” privileges — only Alameda. Wang’s testimony suggests that the fraud at FTX started very early since the same day that allow_negative was switched on, Bankman-Fried tweeted that Alameda’s account “was like everyone else’s.”\n\nThe general sense I got, from the testimony of Bankman-Fried’s former friends, was that things just kept escalating. For instance, Alameda Research first had a negative balance in late 2019, Wang testified. Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue. A little later, Wang discovered that Alameda was negative by $50 million more than",
+        "source": "The Verge",
+        "published_at": "2023-10-26 12:00:00",
+        "url": "https://www.theverge.com/2023/10/26/23931777/ftx-sam-bankman-fried-prosecution-case-friends-family"
+      },
+      {
+        "chunk_id": "doc_0305_c0005",
+        "doc_id": "doc_0305",
+        "title": "Today the FTX jury suffered through a code review",
+        "text": "These were market makers, including Alameda, which could be compensated for the losses they take from a “backstop fund,” Wang said. But FTX lied about how much money was in the backstop fund, Wang said. And when there wasn’t enough money in the fund, money was moved there from Alameda’s accounts in order to pay the insurance out, Wang said. In late 2019, Alameda had a negative balance on FTX. Bankman-Fried said it was okay as long as it was lower than FTX’s total trading revenue. Alameda also allegedly kept FTX from looking bad by assuming some",
+        "token_count": 256,
+        "score": 0.10394315829098438,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 1,
+          "bm25": 2,
+          "graph": 3
+        },
+        "original_text": " the open market, but if it couldn’t finish, then backstop liquidity providers would step in. These were market makers, including Alameda, which could be compensated for the losses they take from a “backstop fund,” Wang said.\n\nBut FTX lied about how much money was in the backstop fund, Wang said. In court we saw the code that generated the fake number published on the website: it took the daily trading volume on FTX, multiplied it by a random number, divided it by a billion, and added it to the existing number displayed on the site. It had nothing to do with the actual amount of money in the insurance fund.\n\nAnd when there wasn’t enough money in the fund, money was moved there from Alameda’s accounts in order to pay the insurance out, Wang said.\n\nIn late 2019, Alameda had a negative balance on FTX. Because they sat in an open-plan office, Wang heard a trader ask Bankman-Fried if it was okay to keep withdrawing money from that account. Bankman-Fried said it was okay as long as it was lower than FTX’s total trading revenue. He was the CEO of both companies at the time.\n\nAlameda also allegedly kept FTX from looking bad by assuming some",
+        "source": "The Verge",
+        "published_at": "2023-10-06 22:21:46",
+        "url": "https://www.theverge.com/2023/10/6/23906899/ftx-alameda-sam-bankman-fried-trial-gary-wang-testimony"
+      },
+      {
+        "chunk_id": "doc_0226_c0006",
+        "doc_id": "doc_0226",
+        "title": "Sex, Signal messages, and sabotaging FTX's code: SBF execs and Bahamas roommates tell all in court",
+        "text": "and transfer those funds and had a $65 billion line of credit. \"When customers deposited USD, it went to Alameda,\" he said. Alameda could have negative balances and unlimited withdrawals.\" That \"bug\" in the code was written by Nishad Singh, who was FTX's director of engineering, and reviewed by Wang. In early 2020, Wang said he discovered for the first time Alameda's negative balance exceeded FTX's revenue, an indication that Alameda was taking customer funds. Wang said he brought this to Bankman-Fried's attention several times. He owned roughly 17% of FTX.",
+        "token_count": 256,
+        "score": 0.09704968944099378,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 4,
+          "bm25": 3,
+          "graph": 1
+        },
+        "original_text": " and transfer those funds and had a $65 billion line of credit. \"When customers deposited USD, it went to Alameda,\" he said. \"It existed in the computer code. Alameda could have negative balances and unlimited withdrawals.\" That \"bug\" in the code was written by Nishad Singh, who was FTX's director of engineering, and reviewed by Wang. Bankman-Fried was calling the shots, Wang said. Wang also told the court about a $1 million personal loan he received and a $200 million to $300 million loan in his name from Alameda that was never deposited into his account, but rather was used to make investments into other companies on behalf of FTX. That was all done by Bankman-Fried, he testified. In early 2020, Wang said he discovered for the first time Alameda's negative balance exceeded FTX's revenue, an indication that Alameda was taking customer funds. Wang said he brought this to Bankman-Fried's attention several times. In late 2021, Wang discovered Alameda had withdrawn $3 billion from its $65 billion line of credit. Wang's compensation was a base salary of $200,000 per year plus stock. He owned roughly 17% of FTX.",
+        "source": "Cnbc | World Business News Leader",
+        "published_at": "2023-10-06 20:17:00",
+        "url": "https://www.cnbc.com/2023/10/06/sex-signal-messages-and-sabotaging-ftxs-code-sbf-criminal-trial.html"
+      },
+      {
+        "chunk_id": "doc_0053_c0010",
+        "doc_id": "doc_0053",
+        "title": "The jury finally hears from Sam Bankman-Fried",
+        "text": "to be better at marketing, he could take it over. It didn’t have anything to do with the money Alameda owed FTX at all. Of course not! Bankman-Fried didn’t learn about the $8 billion liability associated with Alameda until October 2022, he said. And he learned it all by himself, by looking at a computer database. Besides the two obvious lies Bankman-Fried told on the stand — about Alameda Research’s name and about “allow_negative” — I have been struck by how little he seems to know about his own companies.",
+        "token_count": 177,
+        "score": 0.08919254658385092,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 3,
+          "bm25": 8,
+          "graph": 5
+        },
+        "original_text": " to be better at marketing, he could take it over. It didn’t have anything to do with the money Alameda owed FTX at all.\n\nOf course not! Bankman-Fried didn’t learn about the $8 billion liability associated with Alameda until October 2022, he said. And he learned it all by himself, by looking at a computer database. When he found it, he was “very surprised!”\n\nBesides the two obvious lies Bankman-Fried told on the stand — about Alameda Research’s name and about “allow_negative” — I have been struck by how little he seems to know about his own companies. Apparently, Singh, Wang, and Ellison were out there just doing whatever their little hearts desired. Because Bankman-Fried was a CEO, but definitely not the kind that pays any attention to money at his crypto trading firm and futures exchange.",
+        "source": "The Verge",
+        "published_at": "2023-10-28 00:12:41",
+        "url": "https://www.theverge.com/2023/10/27/23935683/sam-bankman-fried-ftx-fraud-direct-testimony-jury"
+      },
+      {
+        "chunk_id": "doc_0086_c0007",
+        "doc_id": "doc_0086",
+        "title": "Sam Bankman-Fried was a terrible boyfriend",
+        "text": "office. And when Alameda was scrounging for funds, Bankman-Fried told Ellison that FTX would be a good source of capital. The $65 billion line of credit Alameda Research had meant that it did not have to post collateral. It also wasn’t visible to FTX’s auditors — she’d raised the question with Bankman-Fried, and he told her not to worry about it. Alameda’s credit line — which was taken in increments of $100,000 to $10 million at a time — was used for trading. It was Bankman-Fried’s decision,",
+        "token_count": 256,
+        "score": 0.08887820512820514,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 5,
+          "bm25": 6,
+          "graph": 4
+        },
+        "original_text": " office. And when Alameda was scrounging for funds, Bankman-Fried told Ellison that FTX would be a good source of capital. The $65 billion line of credit Alameda Research had meant that it did not have to post collateral. There was no contract and no written terms, she testified. It also wasn’t visible to FTX’s auditors — she’d raised the question with Bankman-Fried, and he told her not to worry about it.\n\nAlameda’s credit line — which was taken in increments of $100,000 to $10 million at a time — was used for trading. Using the effectively unlimited funds “allowed us to make profitable trades we couldn’t have made otherwise,” Ellison testified.\n\nCustomer funds were also used when Bankman-Fried bought back FTX shares from Binance, an early investor, in the summer of 2021. Bankman-Fried told Ellison it was “really important,” otherwise “Binance would do things to mess with FTX.” Ellison says she told him Alameda didn’t have the money. So Bankman-Fried took $1 billion of FTX customer funds to buy out Binance, the first time Ellison recalled an amount that large. It was Bankman-Fried’s decision,",
+        "source": "The Verge",
+        "published_at": "2023-10-10 23:50:21",
+        "url": "https://www.theverge.com/2023/10/10/23912036/sam-bankman-fried-ftx-caroline-ellison-alameda-research"
+      }
+    ],
+    "rejected": false,
+    "confidence": 0.7820206880569458,
+    "context_tokens": 697,
+    "retrieval_ms": 220.56562500074506,
+    "answer": "Based on the provided evidence, the answer is **No**.\n\nThe evidence does not contain any article from *Fortune*. The supplied documents are exclusively from *The Verge* and *CNBC*. Therefore, it is impossible to verify whether a *Fortune* article claimed that Alameda Research's business practices were illegal.\n\nHowever, regarding the second part of your question: **Yes**, the articles from *The Verge* (and corroborated by *CNBC*) suggest that Alameda Research had a negative balance that exceeded FTX's revenue, indicating potential financial issues.\n*   [doc_0305] states that Bankman-Fried said it was okay as long as Alameda's negative balance was lower than FTX’s total trading revenue.\n*   [doc_0226] explicitly states that in early 2020, Wang discovered \"Alameda's negative balance exceeded FTX's revenue, an indication that Alameda was taking customer funds.\"",
+    "prompt_tokens": 1055,
+    "completion_tokens": 204,
+    "total_tokens": 1259,
+    "total_ms": 3687.1065410086885
+  },
+  {
+    "question_type": "temporal_query",
+    "expected_answer": "Yes",
+    "gold_doc_ids": [
+      "doc_0033",
+      "doc_0042",
+      "doc_0237"
+    ],
+    "metrics": {
+      "recall": 1.0,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "all_evidence": 1.0
+    },
+    "query": "Between the TechCrunch report on the Google antitrust case published on October 31, 2023, and the TechCrunch report on the class action antitrust suit against Google published on December 15, 2023, was there a consistency in reporting Google's anticompetitive practices?",
+    "method": "vector",
+    "results": [
+      {
+        "chunk_id": "doc_0033_c0005",
+        "doc_id": "doc_0033",
+        "title": "News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line",
+        "text": "“The anticompetitive effects of Google’s scheme cause profound harm to competition, to consumers, to labor, and to a democratic free press,” reads an announcement posted to the website of the law firm handling the case, Hausfeld.\n\n“Plaintiff Helena World Chronicle, LLC invokes the Sherman Act and Clayton Act to seek class-wide monetary and injunctive relief to restore and ensure competition for digital news and reference publishing and set up guardrails to preserve a free marketplace of ideas in the new era of artificial intelligence,” it states.\n\nA Google spokesperson offered a statement on the lawsuit, saying “This lawsuit is meritless. People have many ways to access information and news content today – through publishers’ websites, dedicated apps, social media platforms, print papers and more. Google links people to publishers’ websites more than 24 billion times each month – at no cost to them.”\n\nThe complaint is available below.\n\nHelena World Chronicle, LLC v. Google LLC and Alphabet Inc by TechCrunch on Scribd\n\nEditor’s note: This post was updated after publication with a statement provided by Google on Friday evening.",
+        "token_count": 223,
+        "score": 0.7587332129478455,
+        "source": "TechCrunch",
+        "published_at": "2023-12-15 17:56:02",
+        "url": "https://techcrunch.com/2023/12/15/news-publisher-files-class-action-antitrust-suit-against-google-citing-ais-harms-to-their-bottom-line/"
+      },
+      {
+        "chunk_id": "doc_0237_c0006",
+        "doc_id": "doc_0237",
+        "title": "5 things we learned so far about the Google antitrust case",
+        "text": " to trial in the 1990s.\n\nIf the judge rules against Google, the outcome could look a lot like the Microsoft deal, in which the computer company was required to change its behavior and share its APIs with third-party developers. Microsoft was also banned from making anticompetitive and exclusive deals with computer manufacturers.\n\nGoogle might end up having to turn over all or most of the data it has collected to other search engines so they can improve their products and attract more users. The DOJ has said that Google gets 16 times more data than Bing does everyday.\n\nThe Google outcome could also have a ripple effect on other Big Tech cases. The FTC sued Amazon in September for using anticompetitive and unfair strategies to illegally maintain its monopoly power. The DOJ has been investigating Apple for years over the company’s policy for third-party apps on its devices and whether it unfairly favors its own products. There’s an ongoing case between the FTC and Facebook, wherein the agency calls on Facebook to sell Instagram and WhatsApp.\n\nEnforcers will want to show that antitrust law is still relevant and can successfully take on the biggest, most powerful companies in the world.",
+        "token_count": 231,
+        "score": 0.740264356136322,
+        "source": "TechCrunch",
+        "published_at": "2023-10-31 02:30:32",
+        "url": "https://techcrunch.com/2023/10/30/5-things-we-learned-so-far-about-the-google-antitrust-case/"
+      },
+      {
+        "chunk_id": "doc_0015_c0002",
+        "doc_id": "doc_0015",
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "text": " policy for third-party apps on its devices and whether it unfairly favors its own products. There’s an ongoing case between the FTC and Facebook, wherein the agency calls on Facebook to sell Instagram and WhatsApp.\n\nThis isn’t Google’s only antitrust case in trial right now. The search engine giant last week settled a separate antitrust lawsuit with dating site Match Group. On November 6, Google went to trial with Fortnite maker Epic Games. The latter hopes to prove that Google engages in anticompetitive behavior with regard to its Android app store, Google Play, and its commission structure.\n\nNow, onto the roundup!\n\nA window into Google’s most popular search queries\n\nJudge Amit Mehta ruled to make a list public that provides a glimpse of which search terms make Google the most money. The list of popular search terms ordered by revenue includes 20 terms that were lucrative for the week of September 22, 2018. Information like revenue per search term, how many queries each of those terms got, along with a separate list of popular search terms ordered by queries (not revenue), were all redacted. The list we can see is as follows:\n\niPhone 8\n\niPhone 8 plus\n\nAuto insurance\n\nCar insurance\n\nCheap flights\n\nCar insurance quotes\n\nDirecTV",
+        "token_count": 256,
+        "score": 0.7077211141586304,
+        "source": "TechCrunch",
+        "published_at": "2023-11-13 14:37:44",
+        "url": "https://techcrunch.com/2023/11/13/more-from-the-us-v-google-trial-vertical-search-pre-installs-and-the-case-of-firefox-yahoo/"
+      },
+      {
+        "chunk_id": "doc_0170_c0002",
+        "doc_id": "doc_0170",
+        "title": "Tim Sweeney on Epic’s victory royale over Google",
+        "text": " email that was in discovery about a plan to draw Google into a legal battle over antitrust. Can you describe what it felt like, after four years, to hear the jury find for Epic?\n\nWell, it’s a great day for all developers to see that the Sherman Antitrust Act works in the new era of tech monopolies; we’ve not had a major antitrust verdict against a tech company that meant change and benefits for everybody since the 1990s, with the US v. Microsoft. Back in the early days of the internet. So this is an awesome thing and it’s much needed by the industry which is being strangled by a few gatekeepers imposing insane amounts of control and extracting huge taxes, which not only raise prices for consumers but also make a lot of kinds of products just unviable.\n\nI understand the significance, but... you were there in person. You had a smile on your face, you shook the Google attorney’s hand, you clapped Bornstein on the back. How did you feel in that moment?\n\nWell, it was a great relief. The conventional wisdom that attorneys tell you is that when there’s a rapid jury verdict, it’s typically not good for the plaintiffs making a complicated case, and so there was some trepid",
+        "token_count": 256,
+        "score": 0.685383677482605,
+        "source": "The Verge",
+        "published_at": "2023-12-12 19:17:14",
+        "url": "https://www.theverge.com/23996474/epic-tim-sweeney-interview-win-google-antitrust-lawsuit-district-court"
+      },
+      {
+        "chunk_id": "doc_0042_c0000",
+        "doc_id": "doc_0042",
+        "title": "What to know about Fortnite maker Epic Games’ antitrust battle with Google, starting today",
+        "text": "Match may have settled its antitrust lawsuit with Google last week, but Fortnite maker Epic Games is still set to go to trial with the tech giant today, November 6, in hopes of convincing a jury that Google engages in anticompetitive behavior with regard to its Android app store, Google Play, and its commission structure. This case will differ slightly from Epic’s battle with Apple on the same topic because, this time, Epic can’t allege there’s no other way to load apps onto Android devices, as it could with Apple, because Android does allow for sideloading apps. Though Epic will suggest Google makes that process cumbersome, the bulk of its arguments will center around what it believes are anticompetitive agreements between Google and device manufacturers and developers.\n\nThe precedent Epic’s case will rely on is a Microsoft case where courts found Microsoft to have a monopoly over the operating system and were abusing it, making it hard for users to download alternative browsers, like Netscape, on Windows devices.\n\nTo make its case, Epic plans to bring claims under Sections 1 and 2 of U.S. antitrust law, the Sherman Act, as well as California’s anticompetitive laws, the Cartwright Act, and the Unfair Competition Law. It will attempt to",
+        "token_count": 256,
+        "score": 0.6638030409812927,
+        "source": "TechCrunch",
+        "published_at": "2023-11-06 16:47:11",
+        "url": "https://techcrunch.com/2023/11/06/what-to-know-about-fortnite-maker-epic-games-antitrust-battle-with-google-starting-today/"
+      }
+    ],
+    "rejected": false,
+    "confidence": 0.7587332129478455,
+    "context_tokens": 1309,
+    "retrieval_ms": 88.08379201218486,
+    "answer": "Based on the provided evidence, there is insufficient information to determine a direct consistency in reporting between the specific TechCrunch report from October 31, 2023, and the one from December 15, 2023.\n\nThe October 31 report [doc_0237] discusses potential outcomes of the ongoing DOJ antitrust case against Google, such as data sharing with competitors or bans on exclusive deals, but does not explicitly detail specific \"anticompetitive practices\" in the same manner as a complaint. The December 15 report [doc_0033] details a class action suit by a news publisher citing \"anticompetitive effects of Google’s scheme\" and invoking the Sherman Act and Clayton Act to restore competition for digital news.\n\nWhile both reports concern antitrust issues involving Google, the October 31 article focuses on speculative trial outcomes and comparisons to other Big Tech cases (like Microsoft), whereas the December 15 article focuses on a specific new lawsuit regarding AI's impact on news publishing. The evidence does not provide enough detail to establish whether the reporting was consistent in its characterization of the practices or if it represented different aspects of Google's legal challenges.",
+    "prompt_tokens": 1691,
+    "completion_tokens": 249,
+    "total_tokens": 1940,
+    "total_ms": 4247.301582945511
+  },
+  {
+    "question_type": "temporal_query",
+    "expected_answer": "Yes",
+    "gold_doc_ids": [
+      "doc_0033",
+      "doc_0042",
+      "doc_0237"
+    ],
+    "metrics": {
+      "recall": 1.0,
+      "hit": 1.0,
+      "mrr": 1.0,
+      "all_evidence": 1.0
+    },
+    "query": "Between the TechCrunch report on the Google antitrust case published on October 31, 2023, and the TechCrunch report on the class action antitrust suit against Google published on December 15, 2023, was there a consistency in reporting Google's anticompetitive practices?",
+    "method": "optimized_graphrag",
+    "results": [
+      {
+        "chunk_id": "doc_0033_c0005",
+        "doc_id": "doc_0033",
+        "title": "News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line",
+        "text": "“The anticompetitive effects of Google’s scheme cause profound harm to competition, to consumers, to labor, and to a democratic free press,” reads an announcement posted to the website of the law firm handling the case, Hausfeld. A Google spokesperson offered a statement on the lawsuit, saying “This lawsuit is meritless. Google links people to publishers’ websites more than 24 billion times each month – at no cost to them.” The complaint is available below. Google LLC and Alphabet Inc by TechCrunch on Scribd Editor’s note: This post was updated after publication with a statement provided by Google on Friday evening.",
+        "token_count": 223,
+        "score": 0.10148809523809524,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 1,
+          "bm25": 1,
+          "graph": 20
+        },
+        "original_text": "“The anticompetitive effects of Google’s scheme cause profound harm to competition, to consumers, to labor, and to a democratic free press,” reads an announcement posted to the website of the law firm handling the case, Hausfeld.\n\n“Plaintiff Helena World Chronicle, LLC invokes the Sherman Act and Clayton Act to seek class-wide monetary and injunctive relief to restore and ensure competition for digital news and reference publishing and set up guardrails to preserve a free marketplace of ideas in the new era of artificial intelligence,” it states.\n\nA Google spokesperson offered a statement on the lawsuit, saying “This lawsuit is meritless. People have many ways to access information and news content today – through publishers’ websites, dedicated apps, social media platforms, print papers and more. Google links people to publishers’ websites more than 24 billion times each month – at no cost to them.”\n\nThe complaint is available below.\n\nHelena World Chronicle, LLC v. Google LLC and Alphabet Inc by TechCrunch on Scribd\n\nEditor’s note: This post was updated after publication with a statement provided by Google on Friday evening.",
+        "source": "TechCrunch",
+        "published_at": "2023-12-15 17:56:02",
+        "url": "https://techcrunch.com/2023/12/15/news-publisher-files-class-action-antitrust-suit-against-google-citing-ais-harms-to-their-bottom-line/"
+      },
+      {
+        "chunk_id": "doc_0237_c0006",
+        "doc_id": "doc_0237",
+        "title": "5 things we learned so far about the Google antitrust case",
+        "text": "to trial in the 1990s. If the judge rules against Google, the outcome could look a lot like the Microsoft deal, in which the computer company was required to change its behavior and share its APIs with third-party developers. Microsoft was also banned from making anticompetitive and exclusive deals with computer manufacturers. The DOJ has said that Google gets 16 times more data than Bing does everyday. The Google outcome could also have a ripple effect on other Big Tech cases. There’s an ongoing case between the FTC and Facebook, wherein the agency calls on Facebook to sell Instagram and WhatsApp.",
+        "token_count": 231,
+        "score": 0.10052447552447552,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 2,
+          "bm25": 2,
+          "graph": 6
+        },
+        "original_text": " to trial in the 1990s.\n\nIf the judge rules against Google, the outcome could look a lot like the Microsoft deal, in which the computer company was required to change its behavior and share its APIs with third-party developers. Microsoft was also banned from making anticompetitive and exclusive deals with computer manufacturers.\n\nGoogle might end up having to turn over all or most of the data it has collected to other search engines so they can improve their products and attract more users. The DOJ has said that Google gets 16 times more data than Bing does everyday.\n\nThe Google outcome could also have a ripple effect on other Big Tech cases. The FTC sued Amazon in September for using anticompetitive and unfair strategies to illegally maintain its monopoly power. The DOJ has been investigating Apple for years over the company’s policy for third-party apps on its devices and whether it unfairly favors its own products. There’s an ongoing case between the FTC and Facebook, wherein the agency calls on Facebook to sell Instagram and WhatsApp.\n\nEnforcers will want to show that antitrust law is still relevant and can successfully take on the biggest, most powerful companies in the world.",
+        "source": "TechCrunch",
+        "published_at": "2023-10-31 02:30:32",
+        "url": "https://techcrunch.com/2023/10/30/5-things-we-learned-so-far-about-the-google-antitrust-case/"
+      },
+      {
+        "chunk_id": "doc_0015_c0002",
+        "doc_id": "doc_0015",
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "text": "policy for third-party apps on its devices and whether it unfairly favors its own products. There’s an ongoing case between the FTC and Facebook, wherein the agency calls on Facebook to sell Instagram and WhatsApp. This isn’t Google’s only antitrust case in trial right now. The search engine giant last week settled a separate antitrust lawsuit with dating site Match Group. On November 6, Google went to trial with Fortnite maker Epic Games. The latter hopes to prove that Google engages in anticompetitive behavior with regard to its Android app store, Google Play, and its commission structure. A window into Google’s most popular search queries Auto insurance",
+        "token_count": 256,
+        "score": 0.09601449275362317,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 3,
+          "bm25": 4,
+          "graph": 3
+        },
+        "original_text": " policy for third-party apps on its devices and whether it unfairly favors its own products. There’s an ongoing case between the FTC and Facebook, wherein the agency calls on Facebook to sell Instagram and WhatsApp.\n\nThis isn’t Google’s only antitrust case in trial right now. The search engine giant last week settled a separate antitrust lawsuit with dating site Match Group. On November 6, Google went to trial with Fortnite maker Epic Games. The latter hopes to prove that Google engages in anticompetitive behavior with regard to its Android app store, Google Play, and its commission structure.\n\nNow, onto the roundup!\n\nA window into Google’s most popular search queries\n\nJudge Amit Mehta ruled to make a list public that provides a glimpse of which search terms make Google the most money. The list of popular search terms ordered by revenue includes 20 terms that were lucrative for the week of September 22, 2018. Information like revenue per search term, how many queries each of those terms got, along with a separate list of popular search terms ordered by queries (not revenue), were all redacted. The list we can see is as follows:\n\niPhone 8\n\niPhone 8 plus\n\nAuto insurance\n\nCar insurance\n\nCheap flights\n\nCar insurance quotes\n\nDirecTV",
+        "source": "TechCrunch",
+        "published_at": "2023-11-13 14:37:44",
+        "url": "https://techcrunch.com/2023/11/13/more-from-the-us-v-google-trial-vertical-search-pre-installs-and-the-case-of-firefox-yahoo/"
+      },
+      {
+        "chunk_id": "doc_0042_c0000",
+        "doc_id": "doc_0042",
+        "title": "What to know about Fortnite maker Epic Games’ antitrust battle with Google, starting today",
+        "text": "This case will differ slightly from Epic’s battle with Apple on the same topic because, this time, Epic can’t allege there’s no other way to load apps onto Android devices, as it could with Apple, because Android does allow for sideloading apps. Though Epic will suggest Google makes that process cumbersome, the bulk of its arguments will center around what it believes are anticompetitive agreements between Google and device manufacturers and developers. antitrust law, the Sherman Act, as well as California’s anticompetitive laws, the Cartwright Act, and the Unfair Competition Law. It will attempt to",
+        "token_count": 256,
+        "score": 0.09273752012882448,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 5,
+          "bm25": 3,
+          "graph": 7
+        },
+        "original_text": "Match may have settled its antitrust lawsuit with Google last week, but Fortnite maker Epic Games is still set to go to trial with the tech giant today, November 6, in hopes of convincing a jury that Google engages in anticompetitive behavior with regard to its Android app store, Google Play, and its commission structure. This case will differ slightly from Epic’s battle with Apple on the same topic because, this time, Epic can’t allege there’s no other way to load apps onto Android devices, as it could with Apple, because Android does allow for sideloading apps. Though Epic will suggest Google makes that process cumbersome, the bulk of its arguments will center around what it believes are anticompetitive agreements between Google and device manufacturers and developers.\n\nThe precedent Epic’s case will rely on is a Microsoft case where courts found Microsoft to have a monopoly over the operating system and were abusing it, making it hard for users to download alternative browsers, like Netscape, on Windows devices.\n\nTo make its case, Epic plans to bring claims under Sections 1 and 2 of U.S. antitrust law, the Sherman Act, as well as California’s anticompetitive laws, the Cartwright Act, and the Unfair Competition Law. It will attempt to",
+        "source": "TechCrunch",
+        "published_at": "2023-11-06 16:47:11",
+        "url": "https://techcrunch.com/2023/11/06/what-to-know-about-fortnite-maker-epic-games-antitrust-battle-with-google-starting-today/"
+      },
+      {
+        "chunk_id": "doc_0170_c0002",
+        "doc_id": "doc_0170",
+        "title": "Tim Sweeney on Epic’s victory royale over Google",
+        "text": "email that was in discovery about a plan to draw Google into a legal battle over antitrust. Well, it’s a great day for all developers to see that the Sherman Antitrust Act works in the new era of tech monopolies; we’ve not had a major antitrust verdict against a tech company that meant change and benefits for everybody since the 1990s, with the US v. Microsoft. you were there in person. The conventional wisdom that attorneys tell you is that when there’s a rapid jury verdict, it’s typically not good for the plaintiffs making a complicated case, and so there was some trepid",
+        "token_count": 256,
+        "score": 0.08703703703703702,
+        "retrieval_sources": [
+          "vector",
+          "bm25",
+          "graph"
+        ],
+        "source_ranks": {
+          "vector": 4,
+          "bm25": 7,
+          "graph": 10
+        },
+        "original_text": " email that was in discovery about a plan to draw Google into a legal battle over antitrust. Can you describe what it felt like, after four years, to hear the jury find for Epic?\n\nWell, it’s a great day for all developers to see that the Sherman Antitrust Act works in the new era of tech monopolies; we’ve not had a major antitrust verdict against a tech company that meant change and benefits for everybody since the 1990s, with the US v. Microsoft. Back in the early days of the internet. So this is an awesome thing and it’s much needed by the industry which is being strangled by a few gatekeepers imposing insane amounts of control and extracting huge taxes, which not only raise prices for consumers but also make a lot of kinds of products just unviable.\n\nI understand the significance, but... you were there in person. You had a smile on your face, you shook the Google attorney’s hand, you clapped Bornstein on the back. How did you feel in that moment?\n\nWell, it was a great relief. The conventional wisdom that attorneys tell you is that when there’s a rapid jury verdict, it’s typically not good for the plaintiffs making a complicated case, and so there was some trepid",
+        "source": "The Verge",
+        "published_at": "2023-12-12 19:17:14",
+        "url": "https://www.theverge.com/23996474/epic-tim-sweeney-interview-win-google-antitrust-lawsuit-district-court"
+      }
+    ],
+    "rejected": false,
+    "confidence": 0.7587332129478455,
+    "context_tokens": 705,
+    "retrieval_ms": 282.06870902795345,
+    "answer": "Based on the provided evidence, there is insufficient information to determine if there was a consistency in reporting Google's anticompetitive practices between the two specific TechCrunch reports.\n\nThe October 31, 2023 report [doc_0237] discusses potential outcomes of the DOJ case (comparing it to Microsoft) and mentions that Google receives significantly more data than Bing, but does not explicitly detail specific anticompetitive practices in a way that allows for direct comparison with the December 15 report.\n\nThe December 15, 2023 report [doc_0033] cites a law firm's announcement stating that \"the anticompetitive effects of Google’s scheme cause profound harm to competition,\" but does not specify which practices constitute this \"scheme\" in the provided text.\n\nWhile both reports discuss antitrust litigation against Google, the specific details regarding the nature of the alleged anticompetitive practices are not sufficiently detailed in either excerpt to establish a clear consistency or inconsistency in reporting between them.",
+    "prompt_tokens": 1066,
+    "completion_tokens": 215,
+    "total_tokens": 1281,
+    "total_ms": 3639.593999949284
+  },
+  {
+    "question_type": "null_query",
+    "expected_answer": "Insufficient information.",
+    "gold_doc_ids": [],
+    "metrics": null,
+    "query": "Considering the environmental initiatives discussed in a New York Times article and the tourism statistics mentioned in a report by The Guardian, which letter represents the first initial of the mayor of Cancun who is overseeing the implementation of sustainable practices to address the ecological concerns raised by the increased number of visitors?",
+    "method": "vector",
+    "results": [
+      {
+        "chunk_id": "doc_0410_c0008",
+        "doc_id": "doc_0410",
+        "title": "Strategizing for sustainable development",
+        "text": " improved governance to guarantee long-term climate and disaster resilience.\n\nBUILDING RESILIENCE THROUGH SUSTAINABLE DEVELOPMENT\n\nComing off from the pandemic and with the current global economic climate, it is opportune for the government to proactively drive for actionable policies and programs that focus on building the resiliency of the economy through sustainable development with greater emphasis given to addressing climate change.\n\nNavigating external and domestic economic headwinds will not be an easy feat for the administration, but the private sector will be an important catalyst for sustainable development. With the private sector sharing industry knowledge, resources and potentially even leading certain socio-economic programs and projects of the National Government, it is to be hoped that AmBisyon Natin 2040 of long and healthy lives for Filipinos that are strongly rooted, comfortable, and secure will be achieved.\n\nThis article is for general information only and is not a substitute for professional advice where the facts and circumstances warrant. The views and opinions expressed above are those of the author and do not necessarily represent the views of SGV & Co.\n\nNoel P. Rabaja the strategy and transactions (SaT) service leader of SGV & Co.",
+        "token_count": 236,
+        "score": 0.616021454334259,
+        "source": "Business World",
+        "published_at": "2023-11-05 11:26:10",
+        "url": "https://www.bworldonline.com/economy/2023/11/05/555506/strategizing-for-sustainable-development/"
+      },
+      {
+        "chunk_id": "doc_0233_c0000",
+        "doc_id": "doc_0233",
+        "title": "A scientist reckons with climate grief",
+        "text": "BELFAST, Maine — How does it feel to be a climate scientist in 2023?\n\nLet’s set the scene. Hundreds of picnickers are sprawled across a lawn speckled with colorful blankets. Yachts bob in the bay. Guitars blare, children wrestle and dancers twirl across a concert lawn in the golden glow of a dying summer night.\n\nIt’s a picture-perfect August evening for the seaside town of Belfast’s “Summer Nights” concert series.\n\nOff to the side, Peter Kalmus sits alone. His eyes are closed. His toes are tucked beneath his body. He’s catching an occasional side-eye from onlookers.\n\n“When I’m meditating, I don’t feel anxious,” Kalmus later says, explaining that he strives for two hours of meditation a day to keep his climate anxiety at bay. Otherwise, “it’s completely overwhelming.”\n\nMany of us avoid thinking too deeply about the worst scenarios of climate change. He is fixated on them.\n\nKalmus, 49, thinks civilization is on the path to break down, the Biden administration is clueless on climate, and that he might get fired from his job at NASA if he is arrested for a third time protesting what he views as downright madness:",
+        "token_count": 256,
+        "score": 0.5835756063461304,
+        "source": "Yahoo News",
+        "published_at": "2023-12-24 13:06:02",
+        "url": "https://news.yahoo.com/scientist-reckons-climate-grief-130602750.html"
+      },
+      {
+        "chunk_id": "doc_0234_c0010",
+        "doc_id": "doc_0234",
+        "title": "Hitting the Books: We are the frogs in the boiling pot, it's time we started governing like it.",
+        "text": " mental energy. And there’s the drain of time and attention spent on these platforms rather than in real-world actions.\n\nAny of these areas are worth spending time on, but this essay focuses on how the contemporary media ecology interferes with climate strategy and infrastructure in particular. To understand the dynamic, we need to take a closer look at the concept of energy democracy, as generally understood by the climate movement, and its tenets: renewable, small-scale systems, and community control. The bitter irony of the current moment is that it’s not just rising authoritarianism that is blocking us from good futures. It’s also our narrow and warped conceptions of democracy that are trapping us.\n\nThis article contains affilate links; if you click such a link and make a purchase, we may earn a commission.",
+        "token_count": 159,
+        "score": 0.5760951042175293,
+        "source": "Engadget",
+        "published_at": "2023-10-01 14:30:34",
+        "url": "https://www.engadget.com/hitting-the-books-democracy-in-a-hotter-time-david-orr-mit-press-143034391.html?src=rss"
+      },
+      {
+        "chunk_id": "doc_0084_c0001",
+        "doc_id": "doc_0084",
+        "title": "La desigualdad del estrés por calor",
+        "text": " del 90% de las ciudades que consideramos, encontramos desigualdades a la exposición al calor relacionadas tanto en los ingresos como en la raza”, dijo TC Chakraborty, científico de la Tierra en el Laboratorio Nacional del Noroeste Pacífico y autor principal del estudio. Este tipo de información puede ayudar a los líderes de ciudad a usar mejores medidas de las disparidades del calor, así como proteger a las poblaciones en mayor riesgo de exposición al calor.\n\nEl peligro del calor implacable\n\nLas islas de calor urbano, zonas calientes de la ciudad donde el asfalto, alta densidad de edificios e infraestructura causan que la temperatura aumente más que en las áreas circundantes, albergan millones de personas que no son capaces de escapar de los efectos del implacable calor del verano.\n\nLa exposición crónica al calor excesivo tiene un impacto en la salud cardiovascular, respiratoria y mental.\n\n“Las personas que viven en zonas urbanas suelen caminar para hacer sus tareas diarias. Una de las ventajas de vivir en una ciudad",
+        "token_count": 256,
+        "score": 0.5629476308822632,
+        "source": "Eos: Earth And Space Science News",
+        "published_at": "2023-09-26 12:15:35",
+        "url": "https://eos.org/articles/the-inequality-of-heat-stress-spanish"
+      },
+      {
+        "chunk_id": "doc_0580_c0005",
+        "doc_id": "doc_0580",
+        "title": "Meltwater, the media monitoring startup, gets a $65M investment from Verdane",
+        "text": "’ in ushering in this new era,” he said. That’s an interesting thing to say: Netscape certainly changed how the world looks for information, although it’s far from being part of what we use today. “AI is changing the game for players to challenge the old guard. I think Meltwater’s tech stock is already the most modern and AI-centric in its category. We will continue to invest in AI and that’s something we are very excited about. We are pushing very hard.” Meltwater today says it analyzes around 1 billion documents daily for clients in communications, marketing and PR.",
+        "token_count": 123,
+        "score": 0.547439455986023,
+        "source": "TechCrunch",
+        "published_at": "2023-12-18 10:54:31",
+        "url": "https://techcrunch.com/2023/12/18/meltwater-verdine-fountain-venture/"
+      }
+    ],
+    "rejected": false,
+    "confidence": 0.616021454334259,
+    "context_tokens": 1099,
+    "retrieval_ms": 67.29504105169326,
+    "answer": "Insufficient evidence.",
+    "prompt_tokens": 1423,
+    "completion_tokens": 5,
+    "total_tokens": 1428,
+    "total_ms": 1504.084457992576
+  },
+  {
+    "question_type": "null_query",
+    "expected_answer": "Insufficient information.",
+    "gold_doc_ids": [],
+    "metrics": null,
+    "query": "Considering the environmental initiatives discussed in a New York Times article and the tourism statistics mentioned in a report by The Guardian, which letter represents the first initial of the mayor of Cancun who is overseeing the implementation of sustainable practices to address the ecological concerns raised by the increased number of visitors?",
+    "method": "optimized_graphrag",
+    "results": [],
+    "rejected": true,
+    "confidence": 0.616021454334259,
+    "context_tokens": 0,
+    "retrieval_ms": 60.52499997895211,
+    "answer": "Insufficient evidence.",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "total_ms": 60.53616700228304
+  }
+]
