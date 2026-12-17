@@ -27,3 +27,4 @@ mlruns/
 # Testing and linting
 .pytest_cache/
 .ruff_cache/
+reports/results/demo_before_metadata.json
