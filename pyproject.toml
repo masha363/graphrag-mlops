@@ -1,0 +1,40 @@
+[project]
+name = "graphrag-mlops"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Мария Голубева", email = "masha00766@icloud.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=5.2.0",
+    "matplotlib>=3.11.2",
+    "networkx>=3.6.1",
+    "numpy>=2.4.6",
+    "openai>=3.72.0",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "pyvis>=0.3.2",
+    "rank-bm25>=0.2.2",
+    "scikit-learn>=1.9.1",
+    "sentence-transformers>=6.3.0",
+    "spacy>=3.8.21",
+    "streamlit>=1.68.0",
+    "tiktoken>=0.14.0",
+    "tqdm>=4.70.2",
+]
+
+[project.scripts]
+graphrag-mlops = "graphrag_mlops:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
