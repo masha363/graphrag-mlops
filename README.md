@@ -350,3 +350,7 @@ Recall@5 по сравнению с обычным Vector RAG
 - [NetworkX](https://networkx.org/)
 - [spaCy](https://spacy.io/)
 - [Streamlit](https://streamlit.io/)
+
+## Итоговый отчёт
+
+[Полный отчёт по исследованию GraphRAG (PDF)](reports/GraphRAG_Report.pdf)
