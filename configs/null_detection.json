@@ -1,0 +1,7 @@
+{
+  "best_f1_threshold": 0.6160668667268753,
+  "conservative_threshold": 0.6261082694816589,
+  "selected_threshold": 0.6160668667268753,
+  "roc_auc": 0.9611603843311161,
+  "compression_budget": 128
+}

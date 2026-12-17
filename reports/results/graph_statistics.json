@@ -1,0 +1,30 @@
+{
+  "nodes": 27618,
+  "edges": 162873,
+  "density": 0.00042708111341842195,
+  "components": 1,
+  "node_types": {
+    "Document": 609,
+    "Source": 49,
+    "PublicationDate": 61,
+    "DATE": 3786,
+    "ORG": 8268,
+    "PERSON": 10113,
+    "EVENT": 297,
+    "WORK_OF_ART": 761,
+    "GPE": 1662,
+    "PRODUCT": 539,
+    "NORP": 548,
+    "FAC": 565,
+    "LOC": 360
+  },
+  "edge_types": {
+    "PUBLISHED_BY": 609,
+    "PUBLISHED_ON": 609,
+    "MENTIONS": 48707,
+    "CO_OCCURS": 112948
+  },
+  "build_time_seconds": 227.992712709005,
+  "llm_indexing_tokens": 0,
+  "file_size_mb": 28.26789665222168
+}

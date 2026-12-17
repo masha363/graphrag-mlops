@@ -1,0 +1,20 @@
+{
+  "best_graph_hybrid": {
+    "name": "graph_light",
+    "weights": {
+      "bm25": 1,
+      "vector": 1,
+      "graph": 0.25
+    },
+    "recall_at_5": 0.688839615668884
+  },
+  "best_no_graph_hybrid": {
+    "name": "lexical_strong",
+    "weights": {
+      "bm25": 2,
+      "vector": 1,
+      "graph": 0
+    },
+    "recall_at_5": 0.6956762749445676
+  }
+}
